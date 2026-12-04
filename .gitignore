@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+dist-release/
+build/
+out/
+*.tsbuildinfo
+coverage/
+
+# Rust / Tauri
+target/
+.tauri/
+apps/desktop/src-tauri/gen/
+apps/desktop/src-tauri/binaries/
+apps/desktop/src-tauri/tauri.bundle-ffmpeg.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+
+# Internal documentation, analysis, specs & handoff notes (kept local only)
+docs/*
+!docs/assets/
+!docs/legal/
